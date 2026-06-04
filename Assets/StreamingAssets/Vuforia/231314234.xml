@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARConfig>
+<Tracking>
+<ModelTarget name="231314234" motionHint="adaptive" trackingMode="car" optimizeTrackingFor="default"/>
+
+</Tracking>
+
+<Assembly name="231314234s_assembly" assemblyId="17df6be7c9d94714af5c6b0bf9ee3396">
+<Part name="231314234" translation="0 0 0" rotation="AD: 0 0 1 0"/>
+<EntryPoint name="GuideView_0000" translation="-0.0176653 0.0987615 0.185743" rotation="AD: 0.976346 -0.304051 1.07156 201.188" trained="no">
+
+</EntryPoint>
+<EntryPoint name="GuideView_0001" translation="0.00885034 0.0915141 0.19602" rotation="AD: 0.999997 -0.0282265 0.0929045 213.651" trained="no">
+
+</EntryPoint>
+<EntryPoint name="GuideView_0002" translation="0.0124684 0.109908 0.169049" rotation="AD: -0.951895 -0.400666 1.27623 159.367" trained="no">
+
+</EntryPoint>
+
+</Assembly>
+
+</QCARConfig>

@@ -1,0 +1,5 @@
+C:/Users/EVRV/Documents/Unity/AR_Test2/.utmp/Debug/566ac5v3/arm64-v8a/CMakeFiles/edit_cache.dir
+C:/Users/EVRV/Documents/Unity/AR_Test2/.utmp/Debug/566ac5v3/arm64-v8a/CMakeFiles/rebuild_cache.dir
+C:/Users/EVRV/Documents/Unity/AR_Test2/.utmp/Debug/566ac5v3/arm64-v8a/GameActivity/CMakeFiles/game.dir
+C:/Users/EVRV/Documents/Unity/AR_Test2/.utmp/Debug/566ac5v3/arm64-v8a/GameActivity/CMakeFiles/edit_cache.dir
+C:/Users/EVRV/Documents/Unity/AR_Test2/.utmp/Debug/566ac5v3/arm64-v8a/GameActivity/CMakeFiles/rebuild_cache.dir
